@@ -2,7 +2,7 @@
 
 **CompleteTech LLC** · Research tables, study 01 · December 27, 2026
 
-[Download the interactive report](https://github.com/CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences/raw/refs/heads/main/report.html) · [Results by paper](PAPERS.md) · [Methods](METHODS.md) · [CSV files](data/)
+[Download the report and data (ZIP)](https://github.com/CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences/archive/refs/heads/main.zip) · [Results by paper](PAPERS.md) · [Methods](METHODS.md) · [CSV files](data/)
 
 **Giving the model a smaller job made the largest difference.** With the same experimental reminder strategy, Qwen3 1.7B got 13 of 40 observations right when it had to return every value. When it selected one column and code read the values, it got **40 of 40** right and used **67% fewer tokens**.
 
@@ -36,7 +36,7 @@ Two checks put the gains in context.
 
 ## Explore the evidence
 
-Save [report.html](report.html) using GitHub’s **Download raw file** button and open it locally. It works offline. Filter by task, paper or evaluation set and switch between accuracy and tokens.
+Extract the ZIP and open [report.html](report.html) in a browser. The interactive report works offline. Filter by task, paper or evaluation set and switch between accuracy and tokens.
 
 | Question | Evidence |
 | --- | --- |
