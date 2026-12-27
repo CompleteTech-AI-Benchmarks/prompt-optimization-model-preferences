@@ -1,0 +1,13 @@
+split,task,model,condition,correct,total,accuracy_pct,tokens,seconds,extra_keys,complete_tables,tables,paper_mean_pct,better_papers,tied_papers,worse_papers
+test,table,0.6B,baseline,7,40,17.5,3266,23.515,8,1,8,20.0,0,8,0
+test,table,0.6B,preference,14,40,35.0,3538,27.182,0,3,8,37.5,2,6,0
+test,table,1.7B,baseline,5,40,12.5,3229,57.315,0,1,8,15.0,0,8,0
+test,table,1.7B,preference,13,40,32.5,3437,54.274,0,2,8,35.0,2,5,1
+test,header,0.6B,baseline,31,40,77.5,985,4.681,0,6,8,75.0,0,8,0
+test,header,0.6B,preference,36,40,90.0,1163,5.545,0,7,8,87.5,1,7,0
+test,header,1.7B,baseline,32,40,80.0,954,14.604,0,7,8,87.5,0,8,0
+test,header,1.7B,preference,40,40,100.0,1123,11.082,0,8,8,100.0,1,7,0
+replication,header,0.6B,baseline,9,13,69.231,362,2.113,0,2,3,66.667,0,3,0
+replication,header,0.6B,preference,13,13,100.0,429,2.605,0,3,3,100.0,1,2,0
+replication,header,1.7B,baseline,9,13,69.231,350,3.538,0,2,3,66.667,0,3,0
+replication,header,1.7B,preference,13,13,100.0,414,3.841,0,3,3,100.0,1,2,0

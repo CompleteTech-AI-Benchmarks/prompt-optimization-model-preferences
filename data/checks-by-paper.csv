@@ -1,0 +1,23 @@
+split,model,experiment,condition,paper,version,route,correct,total,tokens,seconds,extra_keys
+test,0.6B,control,original_header_question,S++,2604.01709v1,,4,4,119,0.7523,0
+test,0.6B,control,original_header_question,GGBall,2506.07198v2,,5,5,129,0.809,0
+test,0.6B,control,original_header_question,LIR,2611.08788v1,,8,8,139,0.8507,0
+test,0.6B,control,original_header_question,CB-GVAE,2610.34227v1,,5,5,118,0.8105,0
+test,0.6B,control,original_header_question,Directo,2506.16404v3,,5,5,121,0.587,0
+test,0.6B,control,original_header_question,PolyGraph Discrepancy,2510.06122v2,,4,4,115,0.5037,0
+test,0.6B,control,original_header_question,GraphRCG,2403.01071v2,,0,4,116,0.418,0
+test,0.6B,control,original_header_question,SNACK,2610.19781v3,,5,5,120,0.4328,0
+replication,0.6B,control,original_header_question,SparseDiff,2311.02142v2,,4,4,111,0.5543,0
+replication,0.6B,control,original_header_question,G2PT,2501.01073v2,,0,4,127,0.5913,0
+replication,0.6B,control,original_header_question,SID and CID,2503.21592v2,,5,5,118,0.6354,0
+test,1.7B,control,original_header_question,S++,2604.01709v1,,4,4,112,3.0247,0
+test,1.7B,control,original_header_question,GGBall,2506.07198v2,,0,5,122,2.1664,0
+test,1.7B,control,original_header_question,LIR,2611.08788v1,,0,8,131,2.7338,0
+test,1.7B,control,original_header_question,CB-GVAE,2610.34227v1,,5,5,111,2.6722,0
+test,1.7B,control,original_header_question,Directo,2506.16404v3,,5,5,114,2.3412,0
+test,1.7B,control,original_header_question,PolyGraph Discrepancy,2510.06122v2,,4,4,111,2.0864,0
+test,1.7B,control,original_header_question,GraphRCG,2403.01071v2,,4,4,113,1.718,0
+test,1.7B,control,original_header_question,SNACK,2610.19781v3,,5,5,116,1.5637,0
+replication,1.7B,control,original_header_question,SparseDiff,2311.02142v2,,0,4,106,0.8211,0
+replication,1.7B,control,original_header_question,G2PT,2501.01073v2,,4,4,124,0.9793,0
+replication,1.7B,control,original_header_question,SID and CID,2503.21592v2,,5,5,111,0.9053,0

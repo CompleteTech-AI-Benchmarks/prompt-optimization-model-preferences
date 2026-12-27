@@ -1,0 +1,13 @@
+split,task,model,condition,gained,lost,value_ok,direction_ok,strict_tables,pairs_anywhere,sign_p_two_sided
+test,table,0.6B,baseline,0,0,15,19,1,15,1.0
+test,table,0.6B,preference,7,0,30,19,3,30,0.5
+test,header,0.6B,baseline,0,0,31,31,6,,1.0
+test,header,0.6B,preference,5,0,36,36,7,,1.0
+replication,header,0.6B,baseline,0,0,9,9,2,,1.0
+replication,header,0.6B,preference,4,0,13,13,3,,1.0
+test,table,1.7B,baseline,0,0,10,26,1,10,1.0
+test,table,1.7B,preference,9,1,18,35,2,18,1.0
+test,header,1.7B,baseline,0,0,32,32,7,,1.0
+test,header,1.7B,preference,8,0,40,40,8,,1.0
+replication,header,1.7B,baseline,0,0,9,9,2,,1.0
+replication,header,1.7B,preference,4,0,13,13,3,,1.0
