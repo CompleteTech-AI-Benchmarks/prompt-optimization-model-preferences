@@ -1,0 +1,130 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Read benchmark results on how short prompt reminders change Qwen3 accuracy and token use on research tables.",
+   "icon_sha256": "baee6c3aedad5ce20822e1a1112371c2a89406ef94fb7f6ee07df0d50bb3f390",
+   "language": "HTML",
+   "license": null,
+   "override_sha256": "8196183e593624f7f9aeb51c38c56ed5df5956d9c93c017bbb31b34c09c04a5b",
+   "owner": "CompleteTech-AI-Benchmarks",
+   "repo": "prompt-optimization-model-preferences",
+   "topics": [
+    "completetech",
+    "html",
+    "workspace"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "1bcac245a715618e971a4e2940f763a94ebafecaddb4d36885efcfcbe399b83b"
+   },
+   "assets/accuracy.png": {
+    "sha256": "254a36882c3f1cd2283fe3aee55b866a3de241c1387d9daba57122cdae9d4ac3"
+   },
+   "assets/tokens.png": {
+    "sha256": "eff8c9c64ff0ab169591ea4ff0e63137ae7c25965e7e7a2faf12944e82fc9669"
+   },
+   "docs/images/banner.png": {
+    "sha256": "b56a4e2c874607d9cd09fe36753acd65824491823262d38e519761fc49375407"
+   },
+   "docs/images/card.svg": {
+    "sha256": "70f2df272f53732a7e4060b0e7dea6dc9e0fa2259dd5c4e615c12b3dfe0a220d"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+ "inputs": {
+  "description": "Read benchmark results on how short prompt reminders change Qwen3 accuracy and token use on research tables.",
+  "icon_sha256": "baee6c3aedad5ce20822e1a1112371c2a89406ef94fb7f6ee07df0d50bb3f390",
+  "language": "HTML",
+  "license": null,
+  "override_sha256": "8196183e593624f7f9aeb51c38c56ed5df5956d9c93c017bbb31b34c09c04a5b",
+  "owner": "CompleteTech-AI-Benchmarks",
+  "repo": "prompt-optimization-model-preferences",
+  "topics": [
+   "completetech",
+   "html",
+   "workspace"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 145304,
+   "chips": [
+    {
+     "box": [
+      520,
+      258.5,
+      232.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Eight held-out papers"
+    },
+    {
+     "box": [
+      764.1,
+      258.5,
+      79.7,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "HTML"
+    }
+   ],
+   "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1514007296,
+   "scale": 2,
+   "sha256": "b56a4e2c874607d9cd09fe36753acd65824491823262d38e519761fc49375407"
+  },
+  "card.svg": {
+   "bytes": 25864,
+   "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+   "repository_id": 1514007296,
+   "sha256": "70f2df272f53732a7e4060b0e7dea6dc9e0fa2259dd5c4e615c12b3dfe0a220d"
+  }
+ },
+ "provenance": {
+  "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+  "first_run_at": "2026-12-28T23:02:46Z",
+  "last_changed_at": "2026-12-28T23:02:46Z",
+  "last_run_at": "2026-12-28T23:02:46Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/accuracy.png",
+   "assets/tokens.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

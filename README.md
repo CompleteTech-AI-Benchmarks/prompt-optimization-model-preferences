@@ -1,4 +1,32 @@
-# Prompt optimization for model preferences
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="prompt-optimization-model-preferences by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech AI Benchmarks** · [All repositories](https://github.com/CompleteTech-AI-Benchmarks) · [Contributing](https://github.com/CompleteTech-LLC/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/CompleteTech-LLC/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
+
+# Model Preferences in Prompts
+
+<!-- showcase:badges:start -->
+![Language HTML](https://img.shields.io/badge/language-HTML-1E3A8A)
+![Type Workspace](https://img.shields.io/badge/type-Workspace-005ADD)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=83a1995c79573fcee60249aff7a7ed18f5385c6f43ae08e902f7590164c5fb5a -->
+**Read benchmark results on how short prompt reminders change Qwen3 accuracy and token use on research tables.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+## About
 
 **CompleteTech LLC** · Research tables, study 01 · December 27, 2026
 
@@ -8,7 +36,7 @@
 
 ![Accuracy for two Qwen3 sizes with and without a reminder, broken down by extraction task. Exact counts follow.](assets/accuracy.png)
 
-## What changed with a reminder?
+### What changed with a reminder?
 
 Each comparison uses one prepared table from each of eight held-out research papers. A correct observation requires the method, numeric value and whether higher or lower is preferred. The baseline keeps the same task wording and output requirements.
 
@@ -23,7 +51,7 @@ Changes are in percentage points. The two header gains each came from **one pape
 
 The released optimizer passed both local model identifiers through unchanged. We tested **experimental reminder profiles** through the same adapter. Both sizes independently selected the same reminder for each task. This study leaves open whether model-specific wording is necessary.
 
-## How much did it cost in tokens?
+### How much did it cost in tokens?
 
 ![Input and output tokens per eight calls, broken down by model and task.](assets/tokens.png)
 
@@ -34,7 +62,7 @@ Two checks put the gains in context.
 - An earlier, differently worded header question scored **36/40** on 0.6B and **27/40** on 1.7B. The smaller model matched that earlier score with the reminder, using more tokens.
 - On three additional papers, both models moved from **9/13 to 13/13** on header selection. We report this later check separately because it followed an exploratory analysis.
 
-## Explore the evidence
+## Usage
 
 Extract the ZIP and open [report.html](report.html) in a browser. The interactive report works offline. Filter by task, paper or evaluation set and switch between accuracy and tokens.
 
@@ -52,3 +80,21 @@ The [companion study on ontology guidance](https://github.com/CompleteTech-AI-Be
 [CompleteTech LLC](https://www.complete.tech) · *Innovation at Every Integration* · @CompleteTechLLC · 1-844-TECH-WIN
 
 CompleteTech LLC reserves all rights in its names, marks, tagline and brand artwork.
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->

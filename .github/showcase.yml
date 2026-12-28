@@ -1,0 +1,5 @@
+for: CompleteTech-AI-Benchmarks/prompt-optimization-model-preferences
+subtitle: How short prompt reminders change Qwen3 accuracy
+chips:
+  key:
+  - Eight held-out papers
