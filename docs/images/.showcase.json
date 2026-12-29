@@ -1,12 +1,12 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
  "evidence": {
-  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
    "description": "Read benchmark results on how short prompt reminders change Qwen3 accuracy and token use on research tables.",
    "icon_sha256": "baee6c3aedad5ce20822e1a1112371c2a89406ef94fb7f6ee07df0d50bb3f390",
    "language": "HTML",
-   "license": null,
+   "license": "CC-BY-4.0",
    "override_sha256": "8196183e593624f7f9aeb51c38c56ed5df5956d9c93c017bbb31b34c09c04a5b",
    "owner": "CompleteTech-AI-Benchmarks",
    "repo": "prompt-optimization-model-preferences",
@@ -21,7 +21,7 @@
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "1bcac245a715618e971a4e2940f763a94ebafecaddb4d36885efcfcbe399b83b"
+    "sha256": "c45ece8e6a429da06f3536fb3e50c0e7a23e22e13e0361cf488b97744646219f"
    },
    "assets/accuracy.png": {
     "sha256": "254a36882c3f1cd2283fe3aee55b866a3de241c1387d9daba57122cdae9d4ac3"
@@ -30,7 +30,7 @@
     "sha256": "eff8c9c64ff0ab169591ea4ff0e63137ae7c25965e7e7a2faf12944e82fc9669"
    },
    "docs/images/banner.png": {
-    "sha256": "b56a4e2c874607d9cd09fe36753acd65824491823262d38e519761fc49375407"
+    "sha256": "9dec04ba4f1816b33c68593b7acf16005b67241e3d22d028b08472bd7f127ba6"
    },
    "docs/images/card.svg": {
     "sha256": "70f2df272f53732a7e4060b0e7dea6dc9e0fa2259dd5c4e615c12b3dfe0a220d"
@@ -40,12 +40,12 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+ "fingerprint": "e6b1e4c4f68aa1cddb374a219749f0ce0004db609a342e78386b3b596dbbda38",
  "inputs": {
   "description": "Read benchmark results on how short prompt reminders change Qwen3 accuracy and token use on research tables.",
   "icon_sha256": "baee6c3aedad5ce20822e1a1112371c2a89406ef94fb7f6ee07df0d50bb3f390",
   "language": "HTML",
-  "license": null,
+  "license": "CC-BY-4.0",
   "override_sha256": "8196183e593624f7f9aeb51c38c56ed5df5956d9c93c017bbb31b34c09c04a5b",
   "owner": "CompleteTech-AI-Benchmarks",
   "repo": "prompt-optimization-model-preferences",
@@ -59,7 +59,7 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 145304,
+   "bytes": 149043,
    "chips": [
     {
      "box": [
@@ -82,9 +82,20 @@
      "kind": "attr",
      "source": "meta",
      "text": "HTML"
+    },
+    {
+     "box": [
+      855.8,
+      258.5,
+      131.9,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "CC-BY-4.0"
     }
    ],
-   "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+   "fingerprint": "e6b1e4c4f68aa1cddb374a219749f0ce0004db609a342e78386b3b596dbbda38",
    "icon_source": "repo",
    "px": [
     2560,
@@ -92,22 +103,22 @@
    ],
    "repository_id": 1514007296,
    "scale": 2,
-   "sha256": "b56a4e2c874607d9cd09fe36753acd65824491823262d38e519761fc49375407"
+   "sha256": "9dec04ba4f1816b33c68593b7acf16005b67241e3d22d028b08472bd7f127ba6"
   },
   "card.svg": {
    "bytes": 25864,
-   "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+   "fingerprint": "e6b1e4c4f68aa1cddb374a219749f0ce0004db609a342e78386b3b596dbbda38",
    "repository_id": 1514007296,
    "sha256": "70f2df272f53732a7e4060b0e7dea6dc9e0fa2259dd5c4e615c12b3dfe0a220d"
   }
  },
  "provenance": {
-  "fingerprint": "8579924cf747bb022cbbb631ef1d689ae261877cfb38b6a90cb5490d4bfde390",
+  "fingerprint": "e6b1e4c4f68aa1cddb374a219749f0ce0004db609a342e78386b3b596dbbda38",
   "first_run_at": "2026-12-28T23:02:46Z",
-  "last_changed_at": "2026-12-28T23:02:46Z",
-  "last_run_at": "2026-12-28T23:02:46Z",
+  "last_changed_at": "2026-12-29T00:09:25Z",
+  "last_run_at": "2026-12-29T00:09:25Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 1,
+  "run_count": 2,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
